@@ -21,7 +21,7 @@ function moreOften(them, you) {
   return ratio >= 2 ? `${r1(ratio)}× as often` : `${Math.round((ratio - 1) * 100)}% more often`;
 }
 
-/** "Buddha casts Serpent Sting 38% more often than you and gets 52 more DPS from it." */
+/** "Hunter X casts Serpent Sting 38% more often than you and gets 52 more DPS from it." */
 function castSentence(who, name, them, you, extra) {
   const often = moreOften(them, you);
   if (often) return `${who} casts ${name} ${often}${often.endsWith('as often') ? ' as you' : ' than you'}${extra}.`;
