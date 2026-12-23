@@ -1,0 +1,4 @@
+node_modules/
+# Combat logs hold other players' names and are huge
+WoWCombatLog*
+*.log

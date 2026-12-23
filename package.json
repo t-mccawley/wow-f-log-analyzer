@@ -1,0 +1,12 @@
+{
+  "name": "wow-f-log-analyzer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Compare your character with everyone else of the same class in a WoW combat log",
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "start": "python3 -m http.server 8080",
+    "analyze": "node scripts/analyze.mjs"
+  }
+}
